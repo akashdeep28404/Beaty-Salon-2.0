@@ -2,6 +2,12 @@
 
 A comprehensive Flutter application for managing beauty salon services, bookings, and customer history. This app provides a complete solution for beauty salons to handle service bookings with dynamic pricing calculations and customer management.
 
+**Developed by:** Akashdeep Sant
+
+## 📖 About
+
+This Beauty Salon Management App is designed to streamline salon operations with an intuitive interface for booking services and managing customer history. The app features a comprehensive billing system with loyalty rewards, promotional codes, and detailed transaction tracking.
+
 ## 🚀 Features
 
 ### Section A - Service Booking Screen
@@ -65,6 +71,7 @@ A comprehensive Flutter application for managing beauty salon services, bookings
 - **Database**: SQLite with sqflite
 - **State Management**: StatefulWidget with setState
 - **Date Handling**: intl package for formatting
+- **Architecture**: Clean separation of models, services, and UI components
 
 ### Project Structure
 ```
@@ -179,16 +186,25 @@ flutter analyze
 
 ## 🤝 Contributing
 
+Contributions are welcome! Please feel free to submit a Pull Request.
+
 1. Fork the repository
 2. Create a feature branch
 3. Make your changes
 4. Add tests if applicable
 5. Submit a pull request
 
+## 👨‍💻 Developer
+
+**Akashdeep Sant**
+- 📧 Email: akashdeep28404.ad@gmail.com
+- 📱 Phone: +91 7719520278
+- 💼 GitHub: [@akashdeep28404](https://github.com/akashdeep28404)
+
 ## 📞 Support
 
-For support, create an issue in the GitHub repository.
+For support or queries, feel free to contact me directly or create an issue in the GitHub repository.
 
 ---
 
-**Note**: This app was developed as part of a coding challenge to demonstrate Flutter development skills, complex business logic implementation, and modern app architecture patterns.
+*Built with ❤️ using Flutter*
