@@ -113,8 +113,8 @@ lib/
 ### Installation
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/beauty-salon-app.git
-   cd beauty-salon-app
+   git clone https://github.com/akashdeep28404/Beauty-Salon.git
+   cd Beauty-Salon
    ```
 
 2. **Install dependencies**
