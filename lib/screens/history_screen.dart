@@ -258,7 +258,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                   decoration: BoxDecoration(
-                    color: _getServiceTypeColor(booking.serviceType).withOpacity(0.2),
+                    color: _getServiceTypeColor(booking.serviceType).withValues(alpha: 0.2),
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
                       color: _getServiceTypeColor(booking.serviceType),
